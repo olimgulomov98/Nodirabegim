@@ -56,7 +56,7 @@ export function Navbar() {
           }}
           className="text-white text-[24px] font-bold tracking-wide cursor-pointer"
         >
-          SAFOBREND
+          NODIRABEGIM
         </a>
 
         <div className="flex items-center gap-10">
@@ -113,7 +113,7 @@ export function Navbar() {
           }}
           className="text-white text-[20px] font-bold tracking-wide cursor-pointer"
         >
-          SAFOBREND
+          NODIRABEGIM
         </a>
       </nav>
 

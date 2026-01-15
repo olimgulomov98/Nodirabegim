@@ -14,10 +14,16 @@ const resources = {
 
       // About section
       aboutTitle: "О нас",
-      aboutSubtitle: "Слияние моды и наследия",
-      aboutDescription:
-        "SAFOBREND — это не просто бренд мужской одежды, а воплощение стиля и уверенности каждого мужчины. Мы создаём брюки, рубашки, костюмы и другие изделия для мужчин от 7 до 70 лет. Каждая вещь сочетает в себе качество, комфорт и современный дизайн. Одежда от SAFOBREND подчёркивает индивидуальность и подходит как для повседневной жизни, так и для особых случаев. Наша цель — передать через одежду внутреннюю силу и уверенность мужчины. Каждая модель продумана до мелочей, выполнена из прочных тканей и имеет современный стиль. SAFOBREND — это твой стиль, твоя уверенность, твой бренд.",
-
+      aboutSubtitle: "Испытайте ежедневную роскошь с полотенцами NODIRABEGIM",
+      aboutDescription: [
+        "NODIRABEGIM — это больше, чем просто бренд полотенец, это символ элегантности, комфорта и повседневной роскоши.",
+        "Мы создаем высококачественные полотенца для женщин, мужчин и семей, которые ценят мягкость, долговечность и утончённый стиль в каждой детали.",
+        "Наши полотенца изготавливаются из тщательно отобранных прочных материалов, обеспечивая отличную впитываемость, долгий срок службы и нежное прикосновение к коже.",
+        "Каждое изделие сочетает в себе функциональность и современный дизайн, идеально подходя для повседневного использования дома, в отелях, SPA и для особых случаев.",
+        "Наша миссия — привнести тепло, заботу и утонченность в вашу повседневную жизнь с помощью продуманных полотенец, отражающих индивидуальность и качество.",
+        "Каждое изделие создается с вниманием к деталям, объединяя практичность и современную эстетику.",
+        "NODIRABEGIM — ваш комфорт, ваша уверенность, ваш стиль.",
+      ],
       // Products section
       productsTitle: "Продукция",
 
@@ -28,7 +34,7 @@ const resources = {
       email: "Электронная почта",
       address: "Адрес",
       addressText:
-        "Наманганская область, город Наманган, улица Ислама Каримова, 1-й тупик, махалля Орзу, дом 12",
+        "Мингбулакский район, городок Джамашуй, махалля Курикобод, улица Озодлик",
 
       // Language names
       language: "Язык",
@@ -47,10 +53,16 @@ const resources = {
 
       // About section
       aboutTitle: "About Us",
-      aboutSubtitle: "Fusion of Fashion and Heritage",
-      aboutDescription:
-        "SAFOBREND is more than just a men’s clothing brand — it’s a reflection of every man’s style and confidence. We create trousers, shirts, suits, and more for men aged 7 to 70. Each piece combines quality, comfort, and modern design. SAFOBREND clothing emphasizes individuality and is perfect for both everyday wear and special occasions. Our mission is to express a man’s inner strength and confidence through his look. Every design is thoughtfully crafted, made from durable fabrics, and features a contemporary touch. SAFOBREND — your style, your confidence, your brand.",
-
+      aboutSubtitle: "Experience daily luxury with NODIRABEGIM towels",
+      aboutDescription: [
+        "NODIRABEGIM is more than just a towel brand — it is a symbol of elegance, comfort, and everyday luxury.",
+        "We create high-quality towels designed for women, men, and families who value softness, durability, and refined style in every detail.",
+        "Our towels are crafted from carefully selected, durable fabrics that provide exceptional absorbency, long-lasting quality, and a gentle touch on the skin.",
+        "Each product combines functionality with modern design, making it perfect for daily use at home, in hotels, spas, and special occasions.",
+        "Our mission is to bring warmth, care, and sophistication into your daily life through thoughtfully designed towels that reflect individuality and quality.",
+        "Every piece is made with attention to detail, blending practicality with a contemporary aesthetic.",
+        "NODIRABEGIM — your comfort, your confidence, your style.",
+      ],
       // Products section
       productsTitle: "Products",
 
@@ -61,7 +73,7 @@ const resources = {
       email: "Email",
       address: "Address",
       addressText:
-        "Namangan region, Namangan city, Islam Karimov street, 1st dead-end, Orzu neighborhood, house 12",
+        "Mingbulak District, Jamashuy Town, Quriqobod MFY, Ozodlik Street",
 
       // Language names
       language: "Language",
@@ -80,10 +92,17 @@ const resources = {
 
       // About section
       aboutTitle: "Biz haqimizda",
-      aboutSubtitle: "Moda va merosning uyg'unligi",
-      aboutDescription:
-        "SAFOBREND — bu shunchaki kiyim brendi emas, bu har bir erkakning uslubi va ishonchining ifodasidir. Biz 7 yoshdan 70 yoshgacha bo‘lgan erkaklar uchun shimlar, ko‘ylaklar, kostyumlar va boshqa kiyim turlarini yaratamiz. Har bir mahsulotimizda sifat, qulaylik va zamonaviylik uyg‘unlashgan. SAFOBREND kiyimlari har qanday holatda — kundalik hayotda ham, maxsus tadbirlarda ham — sizga o‘ziga xoslik va ishonch bag‘ishlaydi. Bizning maqsadimiz — har bir erkakning tashqi ko‘rinishida ichki kuchi va o‘ziga ishonchini aks ettirishdir. Har bir model puxta o‘ylangan dizayn, bardoshli mato va zamonaviy detalga ega. SAFOBREND — bu sizning uslubingiz, sizning ishonchingiz, sizning brendingiz.",
-
+      aboutSubtitle:
+        "NODIRABEGIM sochiqlari bilan kundalik hashamatni his eting",
+      aboutDescription: [
+        "NODIRABEGIM — bu shunchaki sochiq brendi emas, balki nafislik, qulaylik va kundalik hashamat ramzidir.",
+        "Biz yumshoqlik, mustahkamlik va har bir detallarda nafis uslubni qadrlaydigan ayollar, erkaklar va oilalar uchun yuqori sifatli sochiqlar ishlab chiqaramiz.",
+        "Sochiqlarimiz ehtiyotkorlik bilan tanlangan, mustahkam matolardan tayyorlanib, yuqori nam shimish xususiyati, uzoq xizmat muddati va teriga yoqimli teginishni ta’minlaydi.",
+        "Har bir mahsulot funksionallik va zamonaviy dizayn uyg‘unligida yaratilgan bo‘lib, uy sharoitida, mehmonxonalar, SPA markazlar va maxsus holatlar uchun juda mos keladi.",
+        "Bizning vazifamiz — sifat va individuallikni aks ettiruvchi, puxta o‘ylangan sochiqlar orqali kundalik hayotingizga iliqlik, g‘amxo‘rlik va nafislik olib kirishdir.",
+        "Har bir mahsulot zamonaviy uslub va amaliylik uyg‘unligida, mayda detallarigacha e’tibor bilan ishlab chiqiladi.",
+        "NODIRABEGIM — sizning qulayligingiz, ishonchingiz va uslubingiz.",
+      ],
       // Products section
       productsTitle: "Mahsulotlar",
 
@@ -94,7 +113,7 @@ const resources = {
       email: "Elektron pochta",
       address: "Manzil",
       addressText:
-        "Namangan viloyati, Namangan shahar, Islom Karimov ko'chasi, 1-tupik, Orzu MFY, 12-uy",
+        "Mingbuloq tumani, Jamashuy shaharchasi, Quriqobod MFY, Ozodlik ko'chasi",
 
       // Language names
       language: "Til",

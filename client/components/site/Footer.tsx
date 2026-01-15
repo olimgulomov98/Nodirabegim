@@ -12,12 +12,20 @@ export function Footer() {
             <div className="mt-6 space-y-3 text-sm text-gray-700">
               <p>
                 <span className="font-medium">{t("generalDirector")}:</span>{" "}
-                Хошимов Шохид Юсуфханович
+                Nodirabegim
               </p>
               <p>
                 <span className="font-medium">{t("phoneNumber")}:</span>{" "}
-                <a className="underline" href="tel:+998941560330">
-                  +998 (90) 214-21-54
+                <a className="underline" href="tel:+998945992081">
+                  +998 (94) 599-20-81
+                </a>
+              </p>
+              <p>
+                <span className="font-medium text-[#F8F9FA]">
+                  {t("phoneNumber")}:
+                </span>{" "}
+                <a className="underline" href="tel:+998945122592">
+                  +998 (94) 512-25-92
                 </a>
               </p>
               <p>
@@ -62,7 +70,7 @@ export function Footer() {
           <div className="flex justify-center">
             <div className="w-full">
               <img
-                src="/safobrend-logo.png"
+                src="/nodirabegim-logo.png"
                 alt="safobrend logo"
                 className="h-[250px] w-auto object-contain"
               />
@@ -75,7 +83,7 @@ export function Footer() {
             <div className="overflow-hidden rounded-xl shadow">
               <iframe
                 title="map"
-                src="https://www.google.com/maps?q=41.004141,71.612599&output=embed"
+                src="https://www.google.com/maps?q=40.861661,71.438891&output=embed"
                 width="100%"
                 height="300"
                 style={{ border: 0 }}

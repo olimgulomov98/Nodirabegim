@@ -3,6 +3,9 @@ import { ProductCarousel } from "@/components/site/ProductCarousel";
 
 export default function Index() {
   const { t } = useTranslation();
+  const aboutDescriptions = t("aboutDescription", {
+    returnObjects: true,
+  }) as string[];
 
   return (
     <main className="min-h-screen bg-white">
@@ -10,7 +13,7 @@ export default function Index() {
       <section id="HeroSection" className="relative">
         <div className="inset-0 pt-[80px]">
           <img
-            src="/safobrend-logo.png"
+            src="/nodirabegim-logo.png"
             alt="Hero background"
             className="md:h-[90vh] w-full object-cover"
           />
@@ -26,9 +29,13 @@ export default function Index() {
           <h3 className="text-2xl font-semibold text-gray-900 sm:text-3xl">
             {t("aboutSubtitle")}
           </h3>
-          <p className="mt-5 max-w-2xl text-base leading-8 text-gray-600 text-center">
-            {t("aboutDescription")}
-          </p>
+          <div className="mt-5 max-w-2xl text-base leading-8 text-gray-600 text-center">
+            {aboutDescriptions.map((text, index) => (
+              <p key={index} className="mt-4">
+                {text}
+              </p>
+            ))}
+          </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#Products"
